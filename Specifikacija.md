@@ -45,7 +45,8 @@ Cijena pojedinačne ulaznice iznosi 5 KM.
 
 Radno vrijeme kina je od 12:00 do 00:00.
 
-Prodaja ulaznica moguća je od 12:00 do 22:30, uključujući navedene granične vrijednosti.
+Dozvoljeno vrijeme početka projekcije je od 12:00 do 22:00, uključujući obje granične vrijednosti.
+Prodaja ulaznica moguća je od 12:00 do 22:30, uključujući obje granične vrijednosti.
 
 ### 3.5. Kupovina ulaznica
 
@@ -90,7 +91,7 @@ Pogodnosti se određuju prema datumu i vremenu projekcije, a ne prema trenutku k
 
 Dozvoljene oznake projekcija su 2D, 3D i Panorama.
 
-Vrijeme početka projekcije mora biti unutar radnog vremena kina.
+Dozvoljeno vrijeme početka projekcije je od 12:00 do 22:00, uključujući obje granične vrijednosti.
 
 Svi ulazni parametri su obavezni.
 
