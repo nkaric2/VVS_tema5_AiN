@@ -67,7 +67,7 @@ public class KinoSistem {
                         "Nepoznata vrsta projekcije.");
         }
 
-        if (vrijeme.isBefore(LocalTime.of(12, 0))) {
+        if (vrijeme.isBefore(LocalTime.of(12, 0)) || vrijeme.isAfter(LocalTime.of(22, 0))) {
             throw new IllegalArgumentException(
                     "Nevalidno vrijeme projekcije.");
         }
