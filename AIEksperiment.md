@@ -9,7 +9,7 @@ Predmet testiranja je metoda `izracunajCijenu` sistema za kupovinu i rezervaciju
 ## 2. Uslovi eksperimenta
 
 - AI alat: ChatGPT
-- Model: (Brza opcija; tačna verzija modela nije evidentirana)
+- Model: GPT-6.2 (Brza opcija / Instant)
 - Datum eksperimenta: 22.12.2026.
 - Okruženje: nepersonalizirani privremeni razgovor
 - Ulazni dokument: `Specifikacija.md`
@@ -21,7 +21,6 @@ AI alatu nije dostavljen izvorni kod sistema, prethodno definisane klase ekvival
 
 Na ovaj način nastojala se osigurati nezavisnost AI pristupa od formalnog pristupa testiranju.
 
-## 3. Korišteni prompt
 
 ## 3. Korišteni prompt
 
