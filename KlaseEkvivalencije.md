@@ -1,3 +1,5 @@
+## Odabir metode testiranja i definisanje klasa ekvivalencije
+
 Metoda koju smo odlučili testirati, zajedno sa parametrima:
 izracunajCijenu(
     String vrstaProjekcije,
