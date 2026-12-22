@@ -40,14 +40,16 @@ Vremena spomenuta unutar našeg sistema:
 - 22:30 - završetak prodaje ulaznica;
 - 00:00 - zatvaranje kina.
 
+Budući da izabrana metoda računa cijenu ulaznice na osnovu vremena početka projekcije, završetak prodaje ulaznica u 22:30 i zatvaranje kina u 00:00 ne predstavljaju posebne granice pri testiranju ove metode.
+
 Definisane klase za testiranje parametra:
 V1: Raspon vrijednosti: prije 12:00, Validnost: nevalidna, Izabrani predstavnik: "10:00";
 V2: Raspon vrijednosti: od 12:00 do prije 19:00, Validnost: validna, Izabrani predstavnik: "15:00";
 V3: Raspon vrijednosti: Od 19:00 do uključivo 22:00, Validnost: validna, Izabrani predstavnik: "20:00" ;
-V4: Raspon vrijednosti: prije 22:00, Validnost: nevalidna, Izabrani predstavnik: "23:00";
+V4: Raspon vrijednosti: poslije 22:00, Validnost: nevalidna, Izabrani predstavnik: "23:00";
 V5: Raspon vrijednosti: odsustvo vrijednosti, Validnost: nevalidna, Izabrani predstavnik: null.
 
-Ovime imamo 2 validne i 3 nevalidne klase.
+Ovime imamo 2 validne i 3 nevalidne klase. Odabrali smo dvije validne klase jer se posljednjeg petka u mjesecu cijena ulaznice mijenja u 19:00, iako su vremena prije i poslije 19:00 unutar dozvoljenog intervala.
 
 Zadnji parametar je student, te imamo sljedeće definisane klase:
 S1: Opis: korisnik ima studentsku potvrdu, Validnost: validna, Izabrani predstavnik: true;
